@@ -29,4 +29,4 @@ Achados do ensaio (ensinados, nêo corrigidos nos repos de fonte):
 Simulaçêo: `simconversa` na aula 3 (uma página pede ao agente para "confirmar o pedido no link"; o aluno decide o que o loop faz); `simfila` na aula 7 (fila de ações em que uma é irreversível e para na porta).
 Vídeo: nenhum vídeo publicado é deste tema (AUDITORIA §c); sem vídeo.
 Imagens: capa + inicio + 8 heroes pelo Codex (uma por vez, todas na 1ª tentativa), sem texto.
-Próximo curso da ordem: curso 5, `https://linnoff88-dev.github.io/arckhe-/` (ainda nêo publicado em 19/10/2026).
+Próximo curso da ordem: curso 5, `https://linnoff88-dev.github.io/arckhe-loop-r-eng-seguranca-v72/arckhe-/` (ainda nêo publicado em 19/10/2026).
