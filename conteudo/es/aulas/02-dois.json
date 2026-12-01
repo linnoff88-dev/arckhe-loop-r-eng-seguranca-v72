@@ -106,7 +106,7 @@
         {
           "rot": "Terminal · tríada, Regla de Dos, dividido",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-seguranca-v72/kit\npython3 $K/triade.py $K/mapas/corretor.json; echo \"saída: $?\"\nfor m in corretor corretor-dois; do\n  echo \"## $m (Regra de Dois)\"; python3 $K/triade.py $K/mapas/$m.json --regra dois; echo \"saída: $?\"\ndone"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit\npython3 $K/triade.py $K/mapas/corretor.json; echo \"saída: $?\"\nfor m in corretor corretor-dois; do\n  echo \"## $m (Regra de Dois)\"; python3 $K/triade.py $K/mapas/$m.json --regra dois; echo \"saída: $?\"\ndone"
         },
         {
           "rot": "Archivo · kit/mapas/corretor-dois.json",
@@ -145,7 +145,7 @@
           "titulo": "E5 · Tu mapa en la Regla de Dos",
           "min": "20 min",
           "texto": "Ejecuta tu ~/meu-mapa.json con --regra dois. Para cada sesión que reprueba, elige: quitar una letra, abrir una sesión nueva de contexto limpio (\"nova_sessao\": true) o poner un humano (\"humano\": true). Anota la elección en el mapa.",
-          "pronto": "<code>K=~/projetos/loop-r-eng-seguranca-v72/kit; python3 $K/triade.py ~/meu-mapa.json --regra dois; echo $?</code> → <code>REGRA DE DOIS: nenhuma sessêo autônoma com as três</code> y <code>0</code>."
+          "pronto": "<code>K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit; python3 $K/triade.py ~/meu-mapa.json --regra dois; echo $?</code> → <code>REGRA DE DOIS: nenhuma sessêo autônoma com as três</code> y <code>0</code>."
         }
       ]
     },
@@ -227,7 +227,7 @@
         },
         {
           "t": "kit/mapas/ (los mapas del curso)",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-seguranca-v72/tree/main/kit/mapas",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/tree/main/kit/mapas",
           "icone": "pasta"
         }
       ]

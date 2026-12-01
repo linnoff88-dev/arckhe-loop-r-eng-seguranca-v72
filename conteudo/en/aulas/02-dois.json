@@ -106,7 +106,7 @@
         {
           "rot": "Terminal · trifecta, Rule of Two, split",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-seguranca-v72/kit\npython3 $K/triade.py $K/mapas/corretor.json; echo \"saída: $?\"\nfor m in corretor corretor-dois; do\n  echo \"## $m (Regra de Dois)\"; python3 $K/triade.py $K/mapas/$m.json --regra dois; echo \"saída: $?\"\ndone"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit\npython3 $K/triade.py $K/mapas/corretor.json; echo \"saída: $?\"\nfor m in corretor corretor-dois; do\n  echo \"## $m (Regra de Dois)\"; python3 $K/triade.py $K/mapas/$m.json --regra dois; echo \"saída: $?\"\ndone"
         },
         {
           "rot": "File · kit/mapas/corretor-dois.json",
@@ -145,7 +145,7 @@
           "titulo": "E5 · Your map under the Rule of Two",
           "min": "20 min",
           "texto": "Run your ~/meu-mapa.json with --regra dois. For each session that fails, choose: remove a letter, open a new clean-context session (\"nova_sessao\": true), or add a human (\"humano\": true). Write the choice down in the map.",
-          "pronto": "<code>K=~/projetos/loop-r-eng-seguranca-v72/kit; python3 $K/triade.py ~/meu-mapa.json --regra dois; echo $?</code> → <code>REGRA DE DOIS: nenhuma sessêo autônoma com as três</code> and <code>0</code>."
+          "pronto": "<code>K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit; python3 $K/triade.py ~/meu-mapa.json --regra dois; echo $?</code> → <code>REGRA DE DOIS: nenhuma sessêo autônoma com as três</code> and <code>0</code>."
         }
       ]
     },
@@ -227,7 +227,7 @@
         },
         {
           "t": "kit/mapas/ (the course maps)",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-seguranca-v72/tree/main/kit/mapas",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/tree/main/kit/mapas",
           "icone": "pasta"
         }
       ]

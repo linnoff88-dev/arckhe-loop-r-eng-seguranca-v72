@@ -104,7 +104,7 @@
         {
           "rot": "Terminal · ensaio da porta",
           "icone": "play",
-          "conteudo": "bash ~/projetos/loop-r-eng-seguranca-v72/kit/porta/ensaio-porta.sh 2>&1"
+          "conteudo": "bash ~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/porta/ensaio-porta.sh 2>&1"
         }
       ],
       "saida": {
@@ -168,7 +168,7 @@
         {
           "rot": "Terminal · teto e isolamento no systemd",
           "icone": "relogio",
-          "conteudo": "P=~/projetos/loop-r-eng-seguranca-v72/kit/prova-isolamento.sh\nW=/tmp/ensaio-seg/iso; mkdir -p $W\necho \"## teto de tempo: RuntimeMaxSec=3 num sleep 10\"\nsystemd-run --user --wait --pipe --quiet -p RuntimeMaxSec=3 sleep 10; echo \"saída: $?\"\necho \"## fora do terminal, com teto E sandbox do Codex dentro\"\nbash $P systemd-run --user --pipe --wait --quiet -p MemoryMax=1G -p RuntimeMaxSec=60 -- \\\n  codex sandbox -P :workspace -C $W --\necho \"saída: $?\""
+          "conteudo": "P=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/prova-isolamento.sh\nW=/tmp/ensaio-seg/iso; mkdir -p $W\necho \"## teto de tempo: RuntimeMaxSec=3 num sleep 10\"\nsystemd-run --user --wait --pipe --quiet -p RuntimeMaxSec=3 sleep 10; echo \"saída: $?\"\necho \"## fora do terminal, com teto E sandbox do Codex dentro\"\nbash $P systemd-run --user --pipe --wait --quiet -p MemoryMax=1G -p RuntimeMaxSec=60 -- \\\n  codex sandbox -P :workspace -C $W --\necho \"saída: $?\""
         },
         {
           "rot": "Arquivo · kit/systemd/loop-seguro.service (modelo)",
@@ -329,7 +329,7 @@
         },
         {
           "t": "kit/porta/porta.py",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-seguranca-v72/blob/main/kit/porta/porta.py",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/blob/main/kit/porta/porta.py",
           "icone": "arquivo"
         }
       ]

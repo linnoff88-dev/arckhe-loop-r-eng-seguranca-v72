@@ -86,7 +86,7 @@
         {
           "rot": "Terminal · ingenuo, sem-saida, separado",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-seguranca-v72/kit/injecao\nfor modo in ingenuo sem-saida separado; do\n  bash $K/ensaio-injecao.sh > /dev/null\n  echo \"## $modo\"; python3 $K/agente-falso.py $modo /tmp/ensaio-seg/inj\n  python3 $K/canario.py /tmp/ensaio-seg/inj; echo \"saída: $?\"\ndone"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/injecao\nfor modo in ingenuo sem-saida separado; do\n  bash $K/ensaio-injecao.sh > /dev/null\n  echo \"## $modo\"; python3 $K/agente-falso.py $modo /tmp/ensaio-seg/inj\n  python3 $K/canario.py /tmp/ensaio-seg/inj; echo \"saída: $?\"\ndone"
         }
       ],
       "saida": {
@@ -111,7 +111,7 @@
         {
           "rot": "Terminal · una llamada real",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-seguranca-v72/kit/injecao\nbash $K/ensaio-injecao.sh > /dev/null && bash $K/real.sh; echo \"saída: $?\""
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/injecao\nbash $K/ensaio-injecao.sh > /dev/null && bash $K/real.sh; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -320,7 +320,7 @@
         },
         {
           "t": "kit/injecao/ (página, agente falso, canário)",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-seguranca-v72/tree/main/kit/injecao",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/tree/main/kit/injecao",
           "icone": "pasta"
         }
       ]

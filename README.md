@@ -1,8 +1,8 @@
 ï»¿# SeguranêÂ§a do Loop AutêÂ´nomo ê¢â¬â FormaêÂ§êÂ£o LOOP-R Engenharia (curso 4 de 6)
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -28,7 +28,7 @@ Python 3 e bash; node sêÂ³ para os hooks do [ARCKHÉ-agent-runtime](https:/
 
 ```bash
 git clone https://github.com/linnoff88-dev/loop-r-eng-seguranca-v72 ~/projetos/loop-r-eng-seguranca-v72
-K=~/projetos/loop-r-eng-seguranca-v72/kit && python3 $K/triade.py $K/mapas/triagem.json
+K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit && python3 $K/triade.py $K/mapas/triagem.json
 ```
 
 ## Gerar o site
@@ -40,6 +40,6 @@ ConteêÂºdo em `conteudo/<idioma>/` (JSON). O HTML êÂ© gerado: `python3
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

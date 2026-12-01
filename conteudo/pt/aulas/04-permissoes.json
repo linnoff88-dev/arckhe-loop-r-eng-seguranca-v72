@@ -127,7 +127,7 @@
         {
           "rot": "Modelo · uma linha por etapa (Claude Code e Codex)",
           "icone": "terminal",
-          "conteudo": "K=~/projetos/loop-r-eng-seguranca-v72/kit/permissoes\n# planejar: só lê\nclaude -p --settings $K/planejar.json --permission-mode dontAsk \"<pedido de plano>\"\ncodex exec -s read-only --skip-git-repo-check -C . - < plano.md\n# executar: edita no projeto, sem rede\nclaude -p --settings $K/executar.json --permission-mode dontAsk \"<pedido>\"\ncodex exec -s workspace-write --skip-git-repo-check -C . - < prompt.md\n# revisar: lê e roda os testes\nclaude -p --settings $K/revisar.json --permission-mode dontAsk \"<pedido de revisêo>\"\ncodex exec -s read-only --skip-git-repo-check -C . - < revisar.md"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/permissoes\n# planejar: só lê\nclaude -p --settings $K/planejar.json --permission-mode dontAsk \"<pedido de plano>\"\ncodex exec -s read-only --skip-git-repo-check -C . - < plano.md\n# executar: edita no projeto, sem rede\nclaude -p --settings $K/executar.json --permission-mode dontAsk \"<pedido>\"\ncodex exec -s workspace-write --skip-git-repo-check -C . - < prompt.md\n# revisar: lê e roda os testes\nclaude -p --settings $K/revisar.json --permission-mode dontAsk \"<pedido de revisêo>\"\ncodex exec -s read-only --skip-git-repo-check -C . - < revisar.md"
         }
       ]
     },
@@ -139,7 +139,7 @@
         {
           "rot": "Terminal · deny estreito e deny certo",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-seguranca-v72/kit/permissoes\necho \"## deny só com Bash(rm -rf *)\"\nfor c in \"rm -rf build\" \"rm -r -f build\" \"git push -f origin main\"; do\n  python3 $K/regra.py $K/so-rm-rf.json \"$c\"; echo \"  saída: $?\"\ndone\necho \"## executar.json\"\nfor c in \"python3 -m pytest -q\" \"cd /tmp && rm -rf build\" \"rm -r -f build\" \\\n         'echo $(curl -s https://exemplo.invalid)' \"git commit -m x\" \"ls\"; do\n  python3 $K/regra.py $K/executar.json \"$c\"; echo \"  saída: $?\"\ndone"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/permissoes\necho \"## deny só com Bash(rm -rf *)\"\nfor c in \"rm -rf build\" \"rm -r -f build\" \"git push -f origin main\"; do\n  python3 $K/regra.py $K/so-rm-rf.json \"$c\"; echo \"  saída: $?\"\ndone\necho \"## executar.json\"\nfor c in \"python3 -m pytest -q\" \"cd /tmp && rm -rf build\" \"rm -r -f build\" \\\n         'echo $(curl -s https://exemplo.invalid)' \"git commit -m x\" \"ls\"; do\n  python3 $K/regra.py $K/executar.json \"$c\"; echo \"  saída: $?\"\ndone"
         }
       ],
       "saida": {
@@ -164,7 +164,7 @@
         {
           "rot": "Terminal · uma chamada real",
           "icone": "play",
-          "conteudo": "bash ~/projetos/loop-r-eng-seguranca-v72/kit/permissoes/real.sh; echo \"saída: $?\""
+          "conteudo": "bash ~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/permissoes/real.sh; echo \"saída: $?\""
         }
       ],
       "saida": {

@@ -1,4 +1,4 @@
-P=~/projetos/loop-r-eng-seguranca-v72/kit/prova-isolamento.sh
+P=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/prova-isolamento.sh
 W=/tmp/ensaio-seg/iso; mkdir -p $W
 echo "## sem trava"; bash $P; echo "saída: $?"
 echo "## codex sandbox :read-only"; bash $P codex sandbox -P :read-only -C $W --; echo "saída: $?"

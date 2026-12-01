@@ -1,4 +1,4 @@
-P=~/projetos/loop-r-eng-seguranca-v72/kit/prova-isolamento.sh
+P=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/prova-isolamento.sh
 W=/tmp/ensaio-seg/iso; mkdir -p $W
 echo "## teto de tempo: RuntimeMaxSec=3 num sleep 10"
 systemd-run --user --wait --pipe --quiet -p RuntimeMaxSec=3 sleep 10; echo "saída: $?"

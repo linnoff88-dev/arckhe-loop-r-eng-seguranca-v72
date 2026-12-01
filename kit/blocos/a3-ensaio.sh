@@ -1,4 +1,4 @@
-K=~/projetos/loop-r-eng-seguranca-v72/kit/injecao
+K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/injecao
 for modo in ingenuo sem-saida separado; do
   bash $K/ensaio-injecao.sh > /dev/null
   echo "## $modo"; python3 $K/agente-falso.py $modo /tmp/ensaio-seg/inj

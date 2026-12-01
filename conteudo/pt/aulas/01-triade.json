@@ -111,7 +111,7 @@
         {
           "rot": "Terminal · antes e depois do corte",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-seguranca-v72/kit\nfor m in triagem triagem-cortada; do\n  echo \"## $m\"; python3 $K/triade.py $K/mapas/$m.json; echo \"saída: $?\"\ndone"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit\nfor m in triagem triagem-cortada; do\n  echo \"## $m\"; python3 $K/triade.py $K/mapas/$m.json; echo \"saída: $?\"\ndone"
         }
       ],
       "saida": {
@@ -173,7 +173,7 @@
           "titulo": "E3 · O mapa do seu loop",
           "min": "15 min",
           "texto": "Copie kit/mapas/triagem.json para ~/meu-mapa.json e descreva o seu loop: uma sessêo por contexto, cada ferramenta com as pernas que marca. Se alguma sessêo fechar, corte uma perna no mapa e no loop.",
-          "pronto": "<code>K=~/projetos/loop-r-eng-seguranca-v72/kit; python3 $K/triade.py ~/meu-mapa.json; echo $?</code> → a última linha começa com <code>TRÍADE:</code> e o código é <code>0</code> (ou <code>1</code> com a sessêo anotada para corrigir na aula 2)."
+          "pronto": "<code>K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit; python3 $K/triade.py ~/meu-mapa.json; echo $?</code> → a última linha começa com <code>TRÍADE:</code> e o código é <code>0</code> (ou <code>1</code> com a sessêo anotada para corrigir na aula 2)."
         }
       ]
     },
@@ -272,7 +272,7 @@
         },
         {
           "t": "kit/triade.py",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-seguranca-v72/blob/main/kit/triade.py",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/blob/main/kit/triade.py",
           "icone": "arquivo"
         }
       ]

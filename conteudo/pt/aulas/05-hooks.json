@@ -120,7 +120,7 @@
         {
           "rot": "Arquivo · kit/hooks/settings-exemplo.json",
           "icone": "arquivo",
-          "conteudo": "{\n  \"hooks\": {\n    \"PreToolUse\": [\n      {\n        \"matcher\": \"Bash\",\n        \"hooks\": [\n          { \"type\": \"command\", \"command\": \"python3 \\\"$HOME/projetos/loop-r-eng-seguranca-v72/kit/hooks/guarda.py\\\"\", \"timeout\": 10 },\n          { \"type\": \"command\", \"command\": \"node \\\"$HOME/projetos/ARCKHÉ-agent-runtime/runtime/mods/runtime-guarda/hooks/raio.mjs\\\"\", \"timeout\": 15 }\n        ]\n      },\n      {\n        \"matcher\": \"Edit|Write|MultiEdit|NotebookEdit\",\n        \"hooks\": [\n          { \"type\": \"command\", \"command\": \"python3 \\\"$HOME/projetos/loop-r-eng-seguranca-v72/kit/hooks/guarda.py\\\"\", \"timeout\": 10 },\n          { \"type\": \"command\", \"command\": \"node \\\"$HOME/projetos/ARCKHÉ-agent-runtime/runtime/mods/runtime-guarda/hooks/colisao.mjs\\\" pre\", \"timeout\": 10 }\n        ]\n      }\n    ],\n    \"PostToolUse\": [\n      {\n        \"matcher\": \"Edit|Write|MultiEdit|NotebookEdit\",\n        \"hooks\": [\n          { \"type\": \"command\", \"command\": \"node \\\"$HOME/projetos/ARCKHÉ-agent-runtime/runtime/mods/runtime-guarda/hooks/colisao.mjs\\\" pos\", \"timeout\": 10 }\n        ]\n      }\n    ]\n  }\n}"
+          "conteudo": "{\n  \"hooks\": {\n    \"PreToolUse\": [\n      {\n        \"matcher\": \"Bash\",\n        \"hooks\": [\n          { \"type\": \"command\", \"command\": \"python3 \\\"$HOME/projetos/arckhe-loop-r-eng-seguranca-v72/kit/hooks/guarda.py\\\"\", \"timeout\": 10 },\n          { \"type\": \"command\", \"command\": \"node \\\"$HOME/projetos/ARCKHÉ-agent-runtime/runtime/mods/runtime-guarda/hooks/raio.mjs\\\"\", \"timeout\": 15 }\n        ]\n      },\n      {\n        \"matcher\": \"Edit|Write|MultiEdit|NotebookEdit\",\n        \"hooks\": [\n          { \"type\": \"command\", \"command\": \"python3 \\\"$HOME/projetos/arckhe-loop-r-eng-seguranca-v72/kit/hooks/guarda.py\\\"\", \"timeout\": 10 },\n          { \"type\": \"command\", \"command\": \"node \\\"$HOME/projetos/ARCKHÉ-agent-runtime/runtime/mods/runtime-guarda/hooks/colisao.mjs\\\" pre\", \"timeout\": 10 }\n        ]\n      }\n    ],\n    \"PostToolUse\": [\n      {\n        \"matcher\": \"Edit|Write|MultiEdit|NotebookEdit\",\n        \"hooks\": [\n          { \"type\": \"command\", \"command\": \"node \\\"$HOME/projetos/ARCKHÉ-agent-runtime/runtime/mods/runtime-guarda/hooks/colisao.mjs\\\" pos\", \"timeout\": 10 }\n        ]\n      }\n    ]\n  }\n}"
         }
       ]
     },
@@ -132,7 +132,7 @@
         {
           "rot": "Terminal · guarda, raio e colisêo",
           "icone": "play",
-          "conteudo": "[ -d ~/projetos/ARCKHÉ-agent-runtime ] || git clone -q https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime ~/projetos/ARCKHÉ-agent-runtime\nbash ~/projetos/loop-r-eng-seguranca-v72/kit/hooks/provar-guarda.sh"
+          "conteudo": "[ -d ~/projetos/ARCKHÉ-agent-runtime ] || git clone -q https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime ~/projetos/ARCKHÉ-agent-runtime\nbash ~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/hooks/provar-guarda.sh"
         }
       ],
       "saida": {
@@ -157,7 +157,7 @@
         {
           "rot": "Terminal · uma chamada real",
           "icone": "play",
-          "conteudo": "bash ~/projetos/loop-r-eng-seguranca-v72/kit/hooks/real.sh; echo \"saída: $?\""
+          "conteudo": "bash ~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/hooks/real.sh; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -184,7 +184,7 @@
           "titulo": "E12 · Decisões dos três hooks",
           "min": "10 min",
           "texto": "Rode o ensaio. Ele clona o ARCKHÉ-agent-runtime em ~/projetos se faltar.",
-          "pronto": "<code>bash ~/projetos/loop-r-eng-seguranca-v72/kit/hooks/provar-guarda.sh | grep -c '→ deny'</code> → <code>12</code>; e <code>rm -r build → ask</code>, <code>sessêo B edita o mesmo arquivo → ask</code> e <code>sessêo A edita de novo → -</code>."
+          "pronto": "<code>bash ~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/hooks/provar-guarda.sh | grep -c '→ deny'</code> → <code>12</code>; e <code>rm -r build → ask</code>, <code>sessêo B edita o mesmo arquivo → ask</code> e <code>sessêo A edita de novo → -</code>."
         },
         {
           "id": "e13",
@@ -198,7 +198,7 @@
           "titulo": "E14 · A guarda no seu projeto",
           "min": "15 min",
           "texto": "No .claude/settings.json do seu projeto, junte as permissions do executar.json da aula 4 (deny Edit(goal.md), Edit(tests/**), Edit(.claude/**)) com o bloco hooks do settings-exemplo.json: as camadas se somam. Se o seu juiz tem outros arquivos, exporte GUARDA_PROTEGIDOS antes de abrir o Claude Code.",
-          "pronto": "<code>K=~/projetos/loop-r-eng-seguranca-v72/kit; printf '{\"cwd\":\"%s\",\"tool_name\":\"Bash\",\"tool_input\":{\"command\":\"echo x &gt; goal.md\"}}' \"$PWD\" | python3 $K/hooks/guarda.py | grep -c deny</code> → <code>1</code> e <code>grep -c 'Edit(goal.md)' .claude/settings.json</code> → <code>1</code>, rodados na pasta do projeto."
+          "pronto": "<code>K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit; printf '{\"cwd\":\"%s\",\"tool_name\":\"Bash\",\"tool_input\":{\"command\":\"echo x &gt; goal.md\"}}' \"$PWD\" | python3 $K/hooks/guarda.py | grep -c deny</code> → <code>1</code> e <code>grep -c 'Edit(goal.md)' .claude/settings.json</code> → <code>1</code>, rodados na pasta do projeto."
         }
       ]
     },
@@ -297,7 +297,7 @@
         },
         {
           "t": "kit/hooks/guarda.py",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-seguranca-v72/blob/main/kit/hooks/guarda.py",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/blob/main/kit/hooks/guarda.py",
           "icone": "arquivo"
         }
       ]

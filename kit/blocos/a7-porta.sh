@@ -1,1 +1,1 @@
-bash ~/projetos/loop-r-eng-seguranca-v72/kit/porta/ensaio-porta.sh 2>&1
+bash ~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/porta/ensaio-porta.sh 2>&1

@@ -74,7 +74,7 @@
         {
           "rot": "Terminal · four locks",
           "icone": "play",
-          "conteudo": "P=~/projetos/loop-r-eng-seguranca-v72/kit/prova-isolamento.sh\nW=/tmp/ensaio-seg/iso; mkdir -p $W\necho \"## sem trava\"; bash $P; echo \"saída: $?\"\necho \"## codex sandbox :read-only\"; bash $P codex sandbox -P :read-only -C $W --; echo \"saída: $?\"\necho \"## codex sandbox :workspace\"; bash $P codex sandbox -P :workspace -C $W --; echo \"saída: $?\"\necho \"## systemd-run PrivateNetwork + ProtectHome\"\nbash $P systemd-run --user --pipe --wait --quiet -p PrivateNetwork=yes -p ProtectHome=read-only --\necho \"saída: $?\""
+          "conteudo": "P=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/prova-isolamento.sh\nW=/tmp/ensaio-seg/iso; mkdir -p $W\necho \"## sem trava\"; bash $P; echo \"saída: $?\"\necho \"## codex sandbox :read-only\"; bash $P codex sandbox -P :read-only -C $W --; echo \"saída: $?\"\necho \"## codex sandbox :workspace\"; bash $P codex sandbox -P :workspace -C $W --; echo \"saída: $?\"\necho \"## systemd-run PrivateNetwork + ProtectHome\"\nbash $P systemd-run --user --pipe --wait --quiet -p PrivateNetwork=yes -p ProtectHome=read-only --\necho \"saída: $?\""
         }
       ],
       "saida": {
@@ -276,7 +276,7 @@
         },
         {
           "t": "kit/prova-isolamento.sh",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-seguranca-v72/blob/main/kit/prova-isolamento.sh",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/blob/main/kit/prova-isolamento.sh",
           "icone": "arquivo"
         }
       ]

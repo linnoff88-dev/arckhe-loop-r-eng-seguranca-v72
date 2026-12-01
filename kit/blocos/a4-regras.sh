@@ -1,4 +1,4 @@
-K=~/projetos/loop-r-eng-seguranca-v72/kit/permissoes
+K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/permissoes
 echo "## deny só com Bash(rm -rf *)"
 for c in "rm -rf build" "rm -r -f build" "git push -f origin main"; do
   python3 $K/regra.py $K/so-rm-rf.json "$c"; echo "  saída: $?"
