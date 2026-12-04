@@ -9,7 +9,7 @@ Oito aulas para quem roda os próprios agentes (Claude Code ou Codex) em loop: t
 
 ## O kit (`kit/`)
 
-Python 3 e bash; node só para os hooks do [arckhe-agent-runtime](https://github.com/linnoff88-dev/arckhe-agent-runtime). Todo ensaio roda sem chamar modelo. Três passos reais (`*/real.sh`) fazem uma chamada `claude -p` cada, pela sua assinatura.
+Python 3 e bash; node só para os hooks do [arckhe-agent-runtime](https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72). Todo ensaio roda sem chamar modelo. Três passos reais (`*/real.sh`) fazem uma chamada `claude -p` cada, pela sua assinatura.
 
 | arquivo | aula | o que faz |
 |---|---|---|
