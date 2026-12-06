@@ -31,4 +31,4 @@ K=~/projetos/arckhe-loop-r-eng-seguranca-v72/kit && python3 $K/triade.py $K/mapa
 
 Conteúdo em `conteudo/<idioma>/` (JSON). O HTML é gerado: `python3 gerar.py && python3 validar.py --links` (e `--lang en|es`). Não edite o HTML à mão.
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-loop-r-eng-seguranca-v72) · conteúdo aberto e gratuito
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-loop-r-eng-seguranca-v72/) · conteúdo aberto e gratuito
