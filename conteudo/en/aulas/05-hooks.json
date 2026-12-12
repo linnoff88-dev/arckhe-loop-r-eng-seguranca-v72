@@ -132,7 +132,7 @@
         {
           "rot": "Terminal · guarda.py, raio.mjs and colisao.mjs",
           "icone": "play",
-          "conteudo": "[ -d ~/projetos/ARCKHÉ-agent-runtime ] || git clone -q https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime ~/projetos/ARCKHÉ-agent-runtime\nbash ~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/hooks/provar-guarda.sh"
+          "conteudo": "[ -d ~/projetos/ARCKHÉ-agent-runtime ] || git clone -q https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/ ~/projetos/ARCKHÉ-agent-runtime\nbash ~/projetos/arckhe-loop-r-eng-seguranca-v72/kit/hooks/provar-guarda.sh"
         }
       ],
       "saida": {
@@ -287,7 +287,7 @@
         },
         {
           "t": "ARCKHÉ-agent-runtime: recipe R7, guard, and dashboard",
-          "href": "https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime/blob/main/runtime/receitas/R7-guarda-e-painel.md",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/",
           "icone": "escudo"
         },
         {
